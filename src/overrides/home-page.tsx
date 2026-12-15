@@ -84,9 +84,6 @@ export async function HomePageOverride() {
                     href={`/updates/${post.slug}`}
                     className="rounded-2xl border border-rose-100 bg-white p-4 transition-colors duration-200 hover:bg-[#FFDEDE]/40"
                   >
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#CF0F47]">
-                      {new Date(post.publishedAt || Date.now()).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
-                    </p>
                     <p className="mt-2 line-clamp-3 text-sm font-semibold leading-6">{post.title}</p>
                   </Link>
                 ))}
